@@ -1,0 +1,27 @@
+{
+  "name": "my-server",
+  "version": "1.0.0",
+  "description": "An express application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mathew2223/npm-test.git"
+  },
+  "keywords": [
+    "express",
+    "server"
+  ],
+  "author": "Sitnikow Mathew",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mathew2223/npm-test/issues"
+  },
+  "homepage": "https://github.com/Mathew2223/npm-test#readme",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "lodash": "^4.17.21"
+  }
+}
